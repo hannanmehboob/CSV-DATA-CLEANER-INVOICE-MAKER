@@ -26,7 +26,7 @@ CSV Data Cleaner and Invoice Maker is an interactive web-based utility designed 
 - **Frontend:** HTML5, CSS3, Modern JavaScript (ES6+)
 - **File Processing:** Browser Native `FileReader` API & Dynamic `Blob` URLs
 - **Version Control & Hosting:** Git, GitHub
-- **Hosting:** Localhost (https://404-founders-csv-invoice-maker.vercel.app/)
+- **Hosting:** Localhost (https://csv-data-cleaner-invoice-maker.vercel.app/)
 
 ## Why This Tech Stack?
 We chose native HTML, CSS, and modern JavaScript because it requires zero build steps, external npm libraries, or complex server configurations. This enabled our team to build, thoroughly test, and deliver a zero-latency, crash-free client-side prototype well within the 6.5-hour hackathon timeframe.
@@ -34,7 +34,6 @@ We chose native HTML, CSS, and modern JavaScript because it requires zero build 
 ## Setup & Installation Instructions
 1. Clone the repository:
 ```bash
-git clone [https://github.com/shubham4738/404-founders-csv-invoice-maker.git](https://github.com/shubham4738/404-founders-csv-invoice-maker.git)
  
 2. Navigate into the project folder:
 ```
@@ -70,6 +69,6 @@ No environment variables, API keys, or `.env` configuration files are required f
 - Multi-currency conversion support and advanced search/filtering across historical invoice archives.
 
 ## Live Demo Link
-
+https://csv-data-cleaner-invoice-maker.vercel.app/
 ## Repository Link
-https://github.com/shubham4738/404-founders-csv-invoice-maker
+https://github.com/hannanmehboob/CSV-DATA-CLEANER-INVOICE-MAKER
